@@ -1,0 +1,13 @@
+{
+  "document_type": "invoice",
+  "language": "en",
+  "invoice_number": "INV-2026-001",
+  "invoice_date": "2026-06-21",
+  "vendor_name": "ABC Office Supplies",
+  "customer_name": "XYZ Corporation",
+  "currency": "USD",
+  "subtotal": 450.00,
+  "tax": 45.00,
+  "total_amount": 495.00,
+  "payment_status": "unpaid"
+}
